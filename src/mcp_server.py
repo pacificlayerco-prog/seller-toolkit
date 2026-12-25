@@ -1,4 +1,5 @@
-"""Seller Toolkit v2 — unified MCPize bundle (35 tools, stdlib only).
+"""Seller Toolkit v3 CANDIDATE — unified MCPize bundle (48 tools, stdlib only).
+NOT deployed; v2 (35 tools) is the deployed-pending build. Deploy = publish, gated.
 
 Families: Weekly Seller Audit (seller_math v0.7) + TagForge (seo_audit) +
 CSV Preflight + Shipping/Landed/Free-shipping (shipping_math, carrier-preset
@@ -11,11 +12,13 @@ Run: python3 src/mcp_server.py  (local test only; deploy = publish, gated)
 """
 import sys, json, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import re
 import seller_math, seo_audit, shipping_math, print_quote, etsy_listing_health, seo_ai_audit
+import fee_math, farm_math, return_math, seller_ops
 from seller_csv_preflight import preflight as _csv_preflight
 from schemas import SCHEMAS
 
-VERSION = "2.0.0"
+VERSION = "3.0.0-candidate"
 # (module, rename map) — order = listing order
 _FAMILIES = [
     (seller_math, {}),
@@ -25,6 +28,9 @@ _FAMILIES = [
     (etsy_listing_health, {}),
     (seo_ai_audit, {"audit_page": "audit_store_page",
                     "audit_batch": "audit_store_batch"}),
+    (fee_math, {}),       # Marketplace Fee Showdown (4)
+    (farm_math, {}),      # Print Farm Queue (3)
+    (return_math, {}),    # Return True-Cost (4)
 ]
 TOOLS = {}
 _ROUTE = {}  # public name -> (module, original name)
@@ -33,6 +39,8 @@ for _mod, _renames in _FAMILIES:
         _public = _renames.get(_name, _name)
         TOOLS[_public] = (_fn, _desc)
         _ROUTE[_public] = (_mod, _name)
+for _n in ("reorder_plan", "reorder_what_if"):
+    TOOLS[_n] = seller_ops.TOOLS[_n]; _ROUTE[_n] = (seller_ops, _n)
 TOOLS["csv_preflight"] = (_csv_preflight,
     "CSV PREFLIGHT: validate+clean an Etsy/eBay/Shopify listing CSV "
     "(<=5000 rows): duplicate SKUs, over-limit titles/tags, mangled "
@@ -47,11 +55,29 @@ def call_tool(name, args):
         args = {}
     if not isinstance(args, dict):
         raise ValueError("args must be an object")
+    args = {k: v for k, v in args.items() if v is not None}  # null = omitted
+    _allowed = set(SCHEMAS[name].get("properties", {}))
+    _unknown = sorted(set(args) - _allowed)
+    if _unknown:
+        raise ValueError(f"unknown argument(s) {_unknown} for {name}; "
+                         f"allowed: {sorted(_allowed)}")
     if name == "csv_preflight":
-        return _csv_preflight(args.get("csv_text", ""), args.get("profile", "etsy"),
-                              bool(args.get("drop_exact_duplicates", False)))
+        return _redact(_csv_preflight(args.get("csv_text", ""), args.get("profile", "etsy"),
+                              bool(args.get("drop_exact_duplicates", False))))
     mod, orig = _ROUTE[name]
-    return mod.call_tool(orig, args)
+    return _redact(mod.call_tool(orig, args))
+
+_PII = [re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+"),
+        re.compile(r"\b\d{3}-\d{2}-\d{4}\b"),
+        re.compile(r"\b(?:\d[ -]?){13,16}\b"),
+        re.compile(r"\b(?:\+?1[ .-]?)?(?:\(\d{3}\)|\d{3})[ .-]\d{3}[ .-]\d{4}\b")]
+def _redact(x):
+    if isinstance(x, str):
+        for rx in _PII: x = rx.sub("[redacted]", x)
+        return x
+    if isinstance(x, list): return [_redact(v) for v in x]
+    if isinstance(x, dict): return {k: _redact(v) for k, v in x.items()}
+    return x
 
 SUPPORTED_PROTOCOLS = {"2024-11-05", "2025-03-26", "2025-06-18"}
 _SUFFIX = (" Estimate only; rates/presets date-stamped in results. "

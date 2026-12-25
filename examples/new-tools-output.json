@@ -1,0 +1,462 @@
+{
+ "compare_channels": {
+  "preset_date": "2026-12-25",
+  "price": 30.0,
+  "orders_per_month": 100.0,
+  "ranking": [
+   {
+    "channel": "shopify",
+    "label": "Shopify Basic",
+    "fees_per_order": 1.56,
+    "fee_pct_of_price": 5.2,
+    "plan_share_per_order": 0.39,
+    "own_shipping_counted": 4.0,
+    "profit_per_order": 15.44,
+    "margin_pct": 51.47,
+    "monthly_profit": 1544.0,
+    "note": "2.9% + $0.30 card + $39/mo plan spread over orders; traffic/ads NOT included"
+   },
+   {
+    "channel": "etsy",
+    "label": "Etsy",
+    "fees_per_order": 3.3,
+    "fee_pct_of_price": 11.0,
+    "plan_share_per_order": 0.0,
+    "own_shipping_counted": 4.0,
+    "profit_per_order": 13.7,
+    "margin_pct": 45.67,
+    "monthly_profit": 1370.0,
+    "note": "6.5% transaction + 3% processing, $0.25 processing + $0.20 listing; Offsite Ads excluded"
+   },
+   {
+    "channel": "ebay",
+    "label": "eBay (no Store)",
+    "fees_per_order": 4.48,
+    "fee_pct_of_price": 14.93,
+    "plan_share_per_order": 0.0,
+    "own_shipping_counted": 4.0,
+    "profit_per_order": 12.52,
+    "margin_pct": 41.73,
+    "monthly_profit": 1252.0,
+    "note": "13.6% final value most categories + $0.40/order over $10 ($0.30 at/under)"
+   },
+   {
+    "channel": "amazon_fba",
+    "label": "Amazon FBA",
+    "fees_per_order": 9.03,
+    "fee_pct_of_price": 30.1,
+    "plan_share_per_order": 0.4,
+    "own_shipping_counted": 0.0,
+    "profit_per_order": 11.97,
+    "margin_pct": 39.9,
+    "monthly_profit": 1197.01,
+    "note": "15% referral most categories + $4.13 FBA example (small std, peak, incl 3.5% surcharge) + Professional plan; set fixed to YOUR size tier"
+   },
+   {
+    "channel": "amazon_fbm",
+    "label": "Amazon FBM (Individual)",
+    "fees_per_order": 5.49,
+    "fee_pct_of_price": 18.3,
+    "plan_share_per_order": 0.0,
+    "own_shipping_counted": 4.0,
+    "profit_per_order": 11.51,
+    "margin_pct": 38.37,
+    "monthly_profit": 1151.0,
+    "note": "15% referral + $0.99/item Individual plan; you ship"
+   }
+  ],
+  "best_channel": "shopify",
+  "best_vs_worst_per_order": 3.93,
+  "best_vs_worst_monthly": 393.0,
+  "warning": "Traffic, conversion, ads (unless ad_pct set), returns and tax differ by channel and are NOT in this math. Presets Dec 2026; override any rate."
+ },
+ "price_for_margin": {
+  "preset_date": "2026-12-25",
+  "target_margin_pct": 40.0,
+  "results": [
+   {
+    "channel": "etsy",
+    "label": "Etsy",
+    "required_price": 26.63,
+    "profit_at_price": 10.65,
+    "margin_pct": 40.0
+   },
+   {
+    "channel": "ebay",
+    "label": "eBay (no Store)",
+    "required_price": 28.88,
+    "profit_at_price": 11.55,
+    "margin_pct": 40.0
+   },
+   {
+    "channel": "amazon_fba",
+    "label": "Amazon FBA",
+    "required_price": 30.07,
+    "profit_at_price": 12.03,
+    "margin_pct": 40.0
+   },
+   {
+    "channel": "amazon_fbm",
+    "label": "Amazon FBM (Individual)",
+    "required_price": 31.09,
+    "profit_at_price": 12.44,
+    "margin_pct": 40.0
+   },
+   {
+    "channel": "shopify",
+    "label": "Shopify Basic",
+    "required_price": 23.98,
+    "profit_at_price": 9.59,
+    "margin_pct": 40.0
+   }
+  ],
+  "cheapest_price_channel": "shopify"
+ },
+ "batch_catalog_compare": {
+  "preset_date": "2026-12-25",
+  "sku_count": 2,
+  "errors": [],
+  "total_monthly_gain_if_best_channel": 231.3,
+  "losing_skus": [],
+  "results": [
+   {
+    "sku": "FUNNEL-HOLDER",
+    "price": 48.99,
+    "orders_per_month": 30.0,
+    "best_channel": "shopify",
+    "best_profit_per_order": 31.29,
+    "worst_channel": "amazon_fbm",
+    "monthly_gain_best_vs_worst": 181.5,
+    "loses_money_everywhere": false,
+    "channels": {
+     "shopify": 31.29,
+     "etsy": 28.81,
+     "amazon_fba": 27.27,
+     "ebay": 26.6,
+     "amazon_fbm": 25.24
+    }
+   },
+   {
+    "sku": "GNOME",
+    "price": 24.99,
+    "orders_per_month": 20.0,
+    "best_channel": "shopify",
+    "best_profit_per_order": 15.33,
+    "worst_channel": "amazon_fbm",
+    "monthly_gain_best_vs_worst": 49.8,
+    "loses_money_everywhere": false,
+    "channels": {
+     "shopify": 15.33,
+     "etsy": 15.09,
+     "ebay": 13.87,
+     "amazon_fba": 13.2,
+     "amazon_fbm": 12.84
+    }
+   }
+  ],
+  "warning": "Best-on-fees is not best overall: traffic/conversion differ. Use to price each channel, not to abandon one blindly."
+ },
+ "volume_crossover": {
+  "preset_date": "2026-12-25",
+  "channel_a": "etsy",
+  "channel_b": "shopify",
+  "profit_a_at_10_orders": 13.7,
+  "profit_b_at_10_orders": 11.93,
+  "profit_a_at_100_orders": 13.7,
+  "profit_b_at_100_orders": 15.44,
+  "profit_a_at_1000_orders": 13.7,
+  "profit_b_at_1000_orders": 15.79,
+  "crossover_orders_per_month": 19,
+  "verdict": "shopify overtakes etsy at ~19 orders/month on fees alone (traffic/ads not counted)."
+ },
+ "schedule_queue": {
+  "makespan_hours": 22.25,
+  "makespan_days_24h": 0.93,
+  "units_scheduled": 5,
+  "total_filament_grams_with_buffer": 960.0,
+  "failure_buffer_pct": 0.0,
+  "setup_minutes_per_job": 5.0,
+  "printers": [
+   {
+    "name": "P1-AMS",
+    "busy_hours": 22.25,
+    "utilization_pct_of_makespan": 100.0,
+    "queue": [
+     {
+      "job": "Sniper Gnome",
+      "unit": 2,
+      "material": "PLA",
+      "color": "red",
+      "start_h": 0.0,
+      "finish_h": 4.08,
+      "due_in_hours": 12.0,
+      "late_by_h": 0
+     },
+     {
+      "job": "Funnel Holder",
+      "unit": 1,
+      "material": "PETG",
+      "color": "black",
+      "start_h": 4.08,
+      "finish_h": 13.17,
+      "due_in_hours": 24.0,
+      "late_by_h": 0
+     },
+     {
+      "job": "Funnel Holder",
+      "unit": 2,
+      "material": "PETG",
+      "color": "black",
+      "start_h": 13.17,
+      "finish_h": 22.25,
+      "due_in_hours": 24.0,
+      "late_by_h": 0
+     }
+    ]
+   },
+   {
+    "name": "P2-PLA-only",
+    "busy_hours": 8.17,
+    "utilization_pct_of_makespan": 36.7,
+    "queue": [
+     {
+      "job": "Sniper Gnome",
+      "unit": 1,
+      "material": "PLA",
+      "color": "red",
+      "start_h": 0.0,
+      "finish_h": 4.08,
+      "due_in_hours": 12.0,
+      "late_by_h": 0
+     },
+     {
+      "job": "Sniper Gnome",
+      "unit": 3,
+      "material": "PLA",
+      "color": "red",
+      "start_h": 4.08,
+      "finish_h": 8.17,
+      "due_in_hours": 12.0,
+      "late_by_h": 0
+     }
+    ]
+   }
+  ],
+  "late_units": [],
+  "unassigned": [],
+  "verdict": "All scheduled units meet their due times."
+ },
+ "material_plan": {
+  "buffer_pct": 10.0,
+  "spool_grams": 1000.0,
+  "lead_time_days": 3.0,
+  "materials": [
+   {
+    "material": "PETG",
+    "color": "black",
+    "needed_g": 1320.0,
+    "on_hand_g": 900.0,
+    "shortfall_g": 420.0,
+    "spools_to_order": 1,
+    "leftover_after_queue_g": -420.0,
+    "days_cover_after_queue": -2.8,
+    "reorder_now": true
+   }
+  ],
+  "total_spools_to_order": 1,
+  "verdict": "Order now: 1x PETG/black"
+ },
+ "capacity_whatif": {
+  "assumptions": {
+   "avg_job_hours": 5.0,
+   "avg_job_grams": 200.0,
+   "utilization_pct": 80.0
+  },
+  "now": {
+   "printers": 2,
+   "hours_per_day": 16.0,
+   "jobs_per_week": 35.8,
+   "jobs_per_month": 155.3,
+   "filament_kg_per_month": 31.06
+  },
+  "plus_one_printer": {
+   "printers": 3,
+   "hours_per_day": 16.0,
+   "jobs_per_week": 53.8,
+   "jobs_per_month": 233.0,
+   "filament_kg_per_month": 46.59
+  },
+  "plus_4h_per_day": {
+   "printers": 2,
+   "hours_per_day": 20.0,
+   "jobs_per_week": 44.8,
+   "jobs_per_month": 194.1,
+   "filament_kg_per_month": 38.83
+  },
+  "note": "Capacity ceiling, not demand. Utilization below 100% covers failures, swaps, idle gaps."
+ },
+ "return_cost": {
+  "kept_order_profit": 17.75,
+  "returned_order_profit": -16.4,
+  "loss_per_return_vs_kept": 34.15,
+  "expected_profit_per_order_shipped": 15.02,
+  "expected_margin_pct_of_price": 37.55,
+  "return_drag_per_order": 2.73,
+  "monthly_profit_expected": 3003.6,
+  "monthly_profit_if_no_returns": 3550.0,
+  "monthly_return_drag": 546.4,
+  "annual_return_drag": 6556.8,
+  "expected_returns_per_month": 16.0,
+  "one_point_return_rate_cut_worth_monthly": 68.3,
+  "note": "Full-refund model; resellable stock recovered at cost. Conversion/ads/tax not modeled."
+ },
+ "breakeven_and_uplift": {
+  "kept_order_profit": 22.0,
+  "returned_order_profit": -12.0,
+  "current_return_rate_pct": 8.0,
+  "expected_profit_per_order_shipped": 19.28,
+  "breakeven_return_rate_pct": 64.71,
+  "headroom_points": 56.71,
+  "verdict": "Profit hits zero at 64.7% returns; you are at 8.0% (56.7 pts of headroom).",
+  "price_uplift_to_cover_returns": 2.96,
+  "uplift_pct_of_price": 7.39,
+  "new_price": 42.96
+ },
+ "policy_compare": {
+  "return_rate_pct_held_constant": 8.0,
+  "policies": [
+   {
+    "policy": "buyer_pays_label",
+    "returned_order_profit": -6.0,
+    "expected_profit_per_order": 19.76,
+    "monthly_profit": 1976.0
+   },
+   {
+    "policy": "restocking_fee_15pct",
+    "returned_order_profit": -6.0,
+    "expected_profit_per_order": 19.76,
+    "monthly_profit": 1976.0
+   },
+   {
+    "policy": "seller_pays_label_no_restock",
+    "returned_order_profit": -12.0,
+    "expected_profit_per_order": 19.28,
+    "monthly_profit": 1928.0
+   }
+  ],
+  "best_on_math_alone": "buyer_pays_label",
+  "warning": "Math alone favors charging buyers. Marketplace policy, law, reviews and conversion may forbid or punish it \u2014 check your channel rules. Not legal advice."
+ },
+ "batch_return_audit": {
+  "sku_count": 2,
+  "errors": [],
+  "total_monthly_return_drag": 542.29,
+  "total_annual_return_drag": 6507.48,
+  "losing_skus": [],
+  "results_ranked_by_drag": [
+   {
+    "sku": "APPAREL-TEE",
+    "return_rate_pct": 18.0,
+    "kept_order_profit": 10.89,
+    "expected_profit_per_order": 6.64,
+    "monthly_return_drag": 509.54,
+    "annual_return_drag": 6114.53,
+    "loses_money_after_returns": false
+   },
+   {
+    "sku": "FUNNEL-HOLDER",
+    "return_rate_pct": 3.0,
+    "kept_order_profit": 23.39,
+    "expected_profit_per_order": 22.29,
+    "monthly_return_drag": 32.75,
+    "annual_return_drag": 392.97,
+    "loses_money_after_returns": false
+   }
+  ]
+ },
+ "reorder_plan": {
+  "method": "safety stock = z x sqrt(lead x demand_var + demand^2 x lead_var); EOQ = sqrt(2 x annual_demand x order_cost / holding_per_unit_year). Normal-demand assumption; lumpy/seasonal SKUs need judgement.",
+  "summary": {
+   "skus": 2,
+   "errors": 0,
+   "order_now_or_critical": 2,
+   "suggested_order_total_cost": 2202.0,
+   "cash_tied_up_on_hand": 270.0
+  },
+  "items": [
+   {
+    "sku": "GNOME",
+    "status": "order_now",
+    "avg_daily_sales": 1.714,
+    "daily_sales_std": 0.7,
+    "lead_time_days": 7.0,
+    "service_level_pct": 95.0,
+    "z": 1.645,
+    "safety_stock_units": 4,
+    "reorder_point_units": 16,
+    "on_hand": 5.0,
+    "on_order": 0.0,
+    "inventory_position": 5.0,
+    "days_of_cover_on_hand": 2.9,
+    "stockout_in_days_at_avg_rate": 2.9,
+    "eoq_units": 144.4,
+    "suggested_order_qty": 145,
+    "suggested_order_cost": 870.0,
+    "annual_demand_units": 626,
+    "annual_spend": 3754.29,
+    "cash_tied_up_on_hand": 30.0,
+    "abc_class": "C"
+   },
+   {
+    "sku": "FUNNEL-HOLDER",
+    "status": "order_now",
+    "avg_daily_sales": 2.0,
+    "daily_sales_std": 0.8,
+    "lead_time_days": 10.0,
+    "service_level_pct": 95.0,
+    "z": 1.645,
+    "safety_stock_units": 8,
+    "reorder_point_units": 28,
+    "on_hand": 20.0,
+    "on_order": 0.0,
+    "inventory_position": 20.0,
+    "days_of_cover_on_hand": 10.0,
+    "stockout_in_days_at_avg_rate": 10.0,
+    "eoq_units": 110.3,
+    "suggested_order_qty": 111,
+    "suggested_order_cost": 1332.0,
+    "annual_demand_units": 730,
+    "annual_spend": 8760.0,
+    "cash_tied_up_on_hand": 240.0,
+    "abc_class": "A"
+   }
+  ],
+  "row_errors": []
+ },
+ "reorder_what_if": {
+  "sku": "FUNNEL-HOLDER",
+  "grid": [
+   {
+    "service_level_pct": 90,
+    "lead_time_days": 10,
+    "safety_stock_units": 4,
+    "reorder_point_units": 24,
+    "safety_stock_cash": 48.0
+   },
+   {
+    "service_level_pct": 95,
+    "lead_time_days": 10,
+    "safety_stock_units": 5,
+    "reorder_point_units": 25,
+    "safety_stock_cash": 60.0
+   },
+   {
+    "service_level_pct": 99,
+    "lead_time_days": 10,
+    "safety_stock_units": 6,
+    "reorder_point_units": 26,
+    "safety_stock_cash": 72.0
+   }
+  ]
+ }
+}

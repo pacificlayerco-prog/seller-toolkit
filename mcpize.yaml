@@ -1,9 +1,9 @@
-# MCPize Seller Toolkit v2 manifest — DRAFT, not deployed/published. $0.
-# Deploy auto-publishes; needs Rodney's explicit tap first.
-# Verify: mcpize doctor --manifest (no login needed for manifest check)
+# MCPize Seller Toolkit v3 CANDIDATE manifest — DRAFT, not deployed/published. $0.
+# v2 (35 tools) is deployed-pending; deploy v3 only on Rodney's explicit tap
+# (deploy auto-publishes / updates the live listing).
 version: 1
 name: seller-toolkit
-description: 35 seller tools in one MCP server — weekly order audit (100 rows, DIM-overbill + duplicate-label flags), catalog shipping audit, landed cost, free-shipping breakeven, TagForge Etsy SEO + cannibalization, listing-health scoring, CSV preflight/cleaning, 3D print quoting, and store-page SEO/schema audit. No scraping, no logins, no stored data.
+description: 48 seller tools in one MCP server — weekly order audit (100 rows, DIM-overbill + duplicate-label flags), marketplace fee showdown (Etsy/eBay/Amazon/Shopify), print-farm queue + filament planning, return true-cost, inventory reorder, catalog shipping audit, landed cost, free-shipping breakeven, TagForge Etsy SEO + cannibalization, listing-health scoring, CSV preflight/cleaning, 3D print quoting, and store-page SEO/schema audit. No scraping, no logins, no stored data.
 runtime: python
 entry: src/mcp_server.py
 build:

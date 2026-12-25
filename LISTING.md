@@ -1,5 +1,5 @@
-# Seller Toolkit v2 — MCPize listing copy (DRAFT, NOT published, $0)
-Dec 25, 2026. One $9/mo bundle, 35 tools, server name `seller-toolkit`
+# Seller Toolkit v3 CANDIDATE — MCPize listing copy (DRAFT, NOT published, $0)
+Dec 25, 2026. One $9/mo bundle, 48 tools (35 from v2 + 13 new), server name `seller-toolkit`
 (Rodney approval needed before first deploy; names are hard to change).
 
 ## Title (dashboard)
@@ -61,6 +61,24 @@ staging pages OK, nothing fetched), `validate_llms_txt`,
 only; missing facts = TODOs, never invented). Honest fence: llms.txt is a
 proposal Google does not use — scored for AI-agent readiness, not rankings.
 
+### Marketplace Fee Showdown (4 tools, NEW in v3)
+`compare_channels` (Etsy/eBay/Amazon FBA/FBM/Shopify/custom ranked by profit
+kept; sample $30 item at 100 orders/mo: Shopify $15.44, Etsy $13.70),
+`price_for_margin`, `batch_catalog_compare` (100 SKUs, best channel + monthly
+$ gain each), `volume_crossover` (Shopify overtakes Etsy at ~19 orders/mo on
+fees alone). Traffic/conversion/ads NOT modeled — stated in every result.
+
+### Print Farm Queue (3 tools, NEW in v3)
+`schedule_queue` (200 units / 50 printers, material capability, priority,
+due times, late flags, utilization), `material_plan` (spool shortfall by
+material+color, spools to order, days of cover), `capacity_whatif`.
+
+### Return True-Cost + Inventory Reorder (6 tools, NEW in v3)
+`return_cost` (expected profit, monthly/annual drag — sample $546.40/mo at
+8% returns), `breakeven_and_uplift`, `policy_compare`, `batch_return_audit`
+(100 SKUs ranked by drag), `reorder_plan` (safety stock, reorder point, EOQ,
+ABC, urgency for 100 SKUs), `reorder_what_if` (service level x lead time).
+
 ### Honest limits
 - You supply the data. No scraping, no marketplace login, no search-volume
   or ranking data, no stored profiles — stateless by design.
@@ -75,7 +93,7 @@ proposal Google does not use — scored for AI-agent readiness, not rankings.
 - **Free tier** (if dashboard limits allow): single-tool evaluation only,
   tightest limit that still lets a buyer test one batch tool once.
   Exact controls UNVERIFIED until deploy wizard.
-- **Standard $9/mo — all 35 tools.** $90/yr if yearly is offered.
+- **Standard $9/mo — all 48 tools.** $90/yr if yearly is offered.
 - **No Pro tier at launch.** Splitting tools across tiers is unverified on
   MCPize and adds support surface before any demand signal; revisit only
   if subscribers ask / usage data shows a natural split (e.g. $15/mo
@@ -83,7 +101,7 @@ proposal Google does not use — scored for AI-agent readiness, not rankings.
 - Keep-math: MCPize 20% → keep **$7.20/sub/mo**; Stripe Connect payout at
   **$50** ≈ 7 sub-months to first cash; 30% → tax bucket.
 - Honest anchor: the same audits run pay-per-call on Apify (≈$6.50/mo
-  weekly habit); the sub buys agent-native convenience + all 35 tools in
+  weekly habit); the sub buys agent-native convenience + all 48 tools in
   one server.
 - Day-30 rule: 0 paying subs after one listing rewrite → cut to $5/mo
   (floor) once; day-90 kill/park if cumulative <$20.

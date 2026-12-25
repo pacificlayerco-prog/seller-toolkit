@@ -25,3 +25,50 @@ _store["audit_store_page"] = _store.pop("audit_page")
 _store["audit_store_batch"] = _store.pop("audit_batch")
 SCHEMAS.update(_store)
 
+
+# ---- v3 additions (Dec 25, 2026): authored from module code + examples ----
+def _o(props, required=()):
+    return {"type": "object", "properties": props, "required": list(required),
+            "additionalProperties": False}
+_N = {"type": "number"}; _S = {"type": "string"}
+_FEE = {"price": _N, "shipping_charged": _N, "shipping_cost": _N, "product_cost": _N,
+        "orders_per_month": _N, "ad_pct": _N,
+        "channels": {"type": "array", "items": _S, "maxItems": 8},
+        "overrides": {"type": "object"}}
+_RET = {k: _N for k in ("price","shipping_charged","product_cost","shipping_out_cost",
+        "return_label_cost","handling_cost","fee_pct","fee_fixed",
+        "nonrefundable_fee_share_pct","unsellable_pct","return_rate_pct",
+        "restocking_fee_pct","orders_per_month")}
+_RET["buyer_pays_return_label"] = {"type": "boolean"}
+_JOB = {"type": "object", "properties": {"name": _S, "quantity": _N, "hours_each": _N,
+        "grams_each": _N, "material": _S, "color": _S, "due_in_hours": _N, "priority": _N}}
+SCHEMAS.update({
+ "compare_channels": _o(_FEE, ["price"]),
+ "price_for_margin": _o({**_FEE, "target_margin_pct": _N}),
+ "batch_catalog_compare": _o({"rows": {"type": "array", "maxItems": 100, "items": {"type": "object"}},
+                              "orders_per_month": _N, "ad_pct": _N,
+                              "channels": {"type": "array", "items": _S}, "overrides": {"type": "object"}}, ["rows"]),
+ "volume_crossover": _o({**_FEE, "channel_a": _S, "channel_b": _S}, ["price"]),
+ "schedule_queue": _o({"printers": {"type": "array", "maxItems": 50, "items": {"type": "object"}},
+                       "jobs": {"type": "array", "items": _JOB},
+                       "setup_minutes_per_job": _N, "failure_buffer_pct": _N}, ["printers", "jobs"]),
+ "material_plan": _o({"jobs": {"type": "array", "items": _JOB},
+                      "spools": {"type": "array", "items": {"type": "object"}},
+                      "buffer_pct": _N, "lead_time_days": _N, "spool_grams": _N,
+                      "daily_usage_grams": {"type": "object"}}, ["jobs"]),
+ "capacity_whatif": _o({"printer_count": _N, "avg_job_hours": _N, "avg_job_grams": _N,
+                        "print_hours_per_day": _N, "utilization_pct": _N}, ["printer_count", "avg_job_hours"]),
+ "return_cost": _o(_RET, ["price"]),
+ "breakeven_and_uplift": _o(_RET, ["price"]),
+ "policy_compare": _o(_RET, ["price"]),
+ "batch_return_audit": _o({"rows": {"type": "array", "maxItems": 100, "items": {"type": "object"}},
+                           **{k: _N for k in ("fee_pct","fee_fixed","orders_per_month")}}, ["rows"]),
+ "reorder_plan": _o({"items": {"type": "array", "maxItems": 100, "items": {"type": "object"}}}, ["items"]),
+ "reorder_what_if": _o({"sku": _S, "on_hand": _N, "avg_daily_sales": _N, "daily_sales_std": _N,
+                        "daily_sales_history": {"type": "array", "items": _N},
+                        "lead_time_days": _N, "lead_time_std_days": _N, "unit_cost": _N,
+                        "service_level_pct": _N, "order_cost": _N, "holding_cost_pct_per_year": _N,
+                        "pack_size": _N, "min_order_qty": _N, "on_order": _N,
+                        "service_levels": {"type": "array", "items": _N},
+                        "lead_times": {"type": "array", "items": _N}}),
+})
