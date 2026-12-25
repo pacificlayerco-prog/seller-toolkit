@@ -1,0 +1,71 @@
+{
+  "version": "0.1.0",
+  "profile": "etsy",
+  "delimiter": ",",
+  "summary": {
+    "data_rows_in": 2,
+    "data_rows_out": 2,
+    "empty_rows_dropped": 0,
+    "exact_duplicates_dropped": 0,
+    "errors": 3,
+    "warnings": 1,
+    "info": 2,
+    "fixes_applied": 2,
+    "rows_with_errors": 1,
+    "readiness_score": 50,
+    "ready_to_import": false,
+    "issues_truncated": false
+  },
+  "issues": [
+    {
+      "row": 2,
+      "field": "price",
+      "code": "price_format",
+      "severity": "info",
+      "message": "Price had currency symbols/separators.",
+      "fix_applied": "'$48.99' -> '48.99'"
+    },
+    {
+      "row": 2,
+      "field": "tags",
+      "code": "tags_duplicates_removed",
+      "severity": "info",
+      "message": "Removed 1 duplicate/empty tags.",
+      "fix_applied": "funnel, garage"
+    },
+    {
+      "row": 3,
+      "field": "title",
+      "code": "duplicate_title",
+      "severity": "warning",
+      "message": "Same title as row 2 \u2014 copied row never edited?"
+    },
+    {
+      "row": 3,
+      "field": "sku",
+      "code": "duplicate_sku",
+      "severity": "error",
+      "message": "Duplicate SKU also on row 2 \u2014 inventory sync/import will collide."
+    },
+    {
+      "row": 3,
+      "field": "quantity",
+      "code": "quantity_too_low",
+      "severity": "error",
+      "message": "Quantity 0 is below the etsy minimum of 1."
+    },
+    {
+      "row": 3,
+      "field": "images",
+      "code": "no_image",
+      "severity": "error",
+      "message": "No image in any IMAGE column \u2014 listing cannot publish."
+    }
+  ],
+  "cleaned_csv": "TITLE,PRICE,QUANTITY,TAGS,SKU,IMAGE1\nBlue Funnel Holder,48.99,5,\"funnel, garage\",FH-BLU,https://img.example/f.jpg\nBlue Funnel Holder,48.99,0,funnel,FH-BLU,\n",
+  "notes": [
+    "Safe fixes only: trim, price format, tag/material dedupe, formula neutralization.",
+    "Never invented: missing titles/prices/quantities are flagged, not filled.",
+    "Keep your original file untouched; import the cleaned copy only after reviewing errors."
+  ]
+}

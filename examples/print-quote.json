@@ -1,0 +1,120 @@
+{
+  "input_note": "fictional demo part",
+  "result": {
+    "label": "wall-holder (fictional)",
+    "channel": "etsy",
+    "quantity": 1,
+    "cost_breakdown": {
+      "material": 3.96,
+      "machine_time": 3.25,
+      "power": 0.13,
+      "labor": 4.0,
+      "failure_allowance": 0.6,
+      "packaging": 0.85,
+      "other": 0.0,
+      "unit_cost": 12.79
+    },
+    "unit_cost": 12.79,
+    "suggested_price": 30.93,
+    "target_margin_pct": 40.0,
+    "at_suggested_price": {
+      "gross": 36.92,
+      "fees": {
+        "transaction": 2.4,
+        "processing": 1.11,
+        "processing_fixed": 0.25,
+        "listing_fixed": 0.2
+      },
+      "total_fees": 3.96,
+      "shipping_cost": 5.4,
+      "net_per_unit": 14.77,
+      "margin_pct": 40.01
+    },
+    "price_ladder": {
+      "20%_margin": 20.45,
+      "30%_margin": 24.82,
+      "40%_margin": 30.93,
+      "50%_margin": 40.04,
+      "60%_margin": 55.13
+    },
+    "quantity_table": [
+      {
+        "quantity": 1,
+        "unit_cost": 12.79,
+        "suggested_unit_price": 30.93,
+        "order_total_at_suggested": 30.93
+      },
+      {
+        "quantity": 5,
+        "unit_cost": 12.79,
+        "suggested_unit_price": 30.93,
+        "order_total_at_suggested": 154.65
+      },
+      {
+        "quantity": 10,
+        "unit_cost": 12.79,
+        "suggested_unit_price": 30.93,
+        "order_total_at_suggested": 309.3
+      },
+      {
+        "quantity": 25,
+        "unit_cost": 12.79,
+        "suggested_unit_price": 30.93,
+        "order_total_at_suggested": 773.25
+      },
+      {
+        "quantity": 50,
+        "unit_cost": 12.79,
+        "suggested_unit_price": 30.93,
+        "order_total_at_suggested": 1546.5
+      },
+      {
+        "quantity": 100,
+        "unit_cost": 12.79,
+        "suggested_unit_price": 30.93,
+        "order_total_at_suggested": 3093.0
+      }
+    ],
+    "assumptions": {
+      "grams": 180.0,
+      "filament_per_kg": 22.0,
+      "print_hours": 6.5,
+      "machine_per_hour": 0.5,
+      "watts": 120.0,
+      "kwh_rate": 0.17,
+      "labor_minutes": 12.0,
+      "labor_per_hour": 20.0,
+      "failure_pct": 5.0,
+      "packaging": 0.85,
+      "other_cost": 0.0,
+      "setup_minutes": 0.0,
+      "shipping_cost": 5.4,
+      "shipping_charged": 5.99
+    },
+    "warnings": [],
+    "fee_rates_as_of": "2026-12-24",
+    "note": "Estimate only. Fee rates as of 2026-12-24 (published US schedules); your marketplace statement wins. Densities are typical values; your filament datasheet wins.",
+    "current_price_check": {
+      "channel": "etsy",
+      "current_price": 24.99,
+      "unit_cost": 12.79,
+      "gross": 30.98,
+      "fees": {
+        "transaction": 2.01,
+        "processing": 0.93,
+        "processing_fixed": 0.25,
+        "listing_fixed": 0.2
+      },
+      "total_fees": 3.39,
+      "net_per_unit": 9.4,
+      "margin_pct": 30.34,
+      "target_margin_pct": 40.0,
+      "break_even_price": 14.61,
+      "price_for_target_margin": 30.93,
+      "verdict": "below_target_margin",
+      "max_discount_pct_to_stay_at_target": 0.0,
+      "fee_rates_as_of": "2026-12-24",
+      "note": "Estimate only. Fee rates as of 2026-12-24 (published US schedules); your marketplace statement wins. Densities are typical values; your filament datasheet wins."
+    }
+  }
+}

@@ -1,0 +1,37 @@
+TOOLS 35 ['marketplace_profit', 'required_price', 'dim_weight', 'print_cost', 'title_cleanup', 'listing_health', 'batch_audit', 'fee_compare', 'break_even', 'discount_guardrail', 'audit_listing_seo', 'audit_shop_seo', 'build_tag_set', 'compare_carriers', 'landed_cost', 'landed_batch', 'free_shipping_threshold', 'price_for_free_shipping', 'box_fit', 'catalog_audit', 'print_quote', 'batch_quote', 'price_check', 'filament_grams', 'machine_rate', 'check_listing_health', 'check_shop_health', 'check_shop_csv', 'parse_listing_url', 'audit_store_page', 'audit_store_batch', 'validate_llms_txt', 'generate_llms_txt', 'generate_product_schema', 'csv_preflight']
+OK marketplace_profit {"channel": "etsy", "gross": 54.98, "fees": {"transaction": 3.57, "processing": 1.9, "listing": 0.2, "offsite_ads": 0.0}, "total_fees": 5.67, "item_cost": 12.0,
+OK required_price {"channel": "etsy", "required_price": 43.45, "gross_at_price": 43.45, "target_margin_pct": 40.0, "check": {"channel": "etsy", "gross": 43.45, "fees": {"transact
+OK dim_weight {"carrier": "usps", "carrier_label": "USPS (Priority/Ground Advantage etc.)", "divisor": 139.0, "entered_in": [16.0, 12.0, 10.0], "rounded_up_in": [16, 12, 10],
+OK print_cost {"material": 3.6, "machine": 3.25, "labor": 0.0, "failure_allowance": 0.76, "packaging": 0.0, "true_cost": 7.61, "note": "Estimate from published rates; verify 
+OK title_cleanup {"original_len": 27, "cleaned": "Wall Funnel Holder!!!", "truncated": false, "cleaned_len": 21, "over_by": 0, "duplicate_words_removed": [], "note": "Estimate f
+OK listing_health {"count": 1, "ok_count": 1, "error_count": 0, "avg_score": 55.0, "flag_counts": {"title_short": 1, "tags_0_of_13": 1, "photos_0_under_5": 1}, "ignored_fields": 
+OK batch_audit {"count": 2, "ok_count": 2, "error_count": 0, "channel": "etsy", "total_net": 39.9, "avg_net": 19.95, "negative_net_count": 0, "dim_flag_count": 0, "duplicate_l
+OK fee_compare {"ranked": [{"channel": "etsy", "net": 22.39, "total_fees": 5.1, "margin_pct": 45.7, "fees": {"transaction": 3.18, "processing": 1.72, "listing": 0.2, "offsite_
+OK break_even {"net_per_unit": 10.0, "fixed_monthly_cost": 200.0, "target_monthly_profit": 0.0, "units_needed": 20, "units_per_day_30d": 0.67, "profit_at_units": 0.0, "note":
+OK discount_guardrail {"channel": "etsy", "price": 48.99, "min_margin_pct": 10.0, "lowest_price_at_floor": 27.27, "max_discount_pct": 44.34, "already_below_floor": false, "check_at_l
+OK audit_listing_seo {"score": 78, "grade": "B", "title": {"chars": 52, "words": 9, "first_60": "Wall Funnel Holder for Garage Oil Changes, 3 Funnels", "repeated_words": [], "subjec
+OK audit_shop_seo {"count": 3, "ok_count": 3, "error_count": 0, "avg_score": 66.0, "shared_tags_3plus_listings": [{"tag": "garage organizer", "listing_count": 3, "listing_ids": [
+OK build_tag_set {"tags": ["oil funnel holder"], "count": 1, "slots_unfilled": 12, "detail": [{"tag": "oil funnel holder", "chars": 17, "source": "seed", "words": 3}], "seed_phr
+OK csv_preflight {"version": "0.1.0", "profile": "etsy", "delimiter": ",", "summary": {"data_rows_in": 2, "data_rows_out": 2, "empty_rows_dropped": 0, "exact_duplicates_dropped"
+OK compare_carriers {"ranked_by_billable_lb": [{"carrier": "fedex_intl_deferred_freight", "label": "FedEx Intl Deferred Freight", "divisor": 166.0, "dim_applies": true, "dim_lb": 1
+OK landed_cost {"units": 100.0, "sellable_units": 100.0, "breakdown_total": {"goods": 1000.0, "freight": 300.0, "insurance": 0.0, "duty_and_tariff": 100.0, "brokerage": 0.0, "
+OK landed_batch {"allocate_by": "value", "duty_basis": "goods", "shared_total_allocated": 300.0, "grand_total_landed": 1800.0, "items": [{"sku": "A", "qty": 50.0, "unit_cost": 
+OK free_shipping_threshold {"inputs": {"avg_order_value": 40.0, "gross_margin_pct": 50.0, "avg_shipping_cost": 9.5, "shipping_charged_now": 5.99}, "contribution_per_order_today": 16.49, "
+OK price_for_free_shipping {"required_price_free_shipping": 49.0, "next_charm_price_at_or_above": 49.99, "required_price_if_shipping_charged_separately": 49.0, "shipping_charged_alternati
+OK box_fit {"fits_any_box": true, "item_in": [10.0, 8.0, 6.0], "padding_in_each_side": 0.5, "needed_in_with_padding": [11.0, 9.0, 7.0], "ranked_fitting_boxes": [{"name": "
+OK catalog_audit {"rows": [{"sku": "BULKY-LAMP", "ok": true, "price": 39.99, "landed_cost": 20.0, "billable_lb": 14, "dim_lb": 14, "winner": "dim", "shipping_cost": 21.0, "shipp
+OK print_quote {"label": null, "channel": "etsy", "quantity": 1, "cost_breakdown": {"material": 3.6, "machine_time": 3.25, "power": 0.13, "labor": 4.0, "failure_allowance": 0.
+OK batch_quote {"channel": "etsy", "quoted": 1, "failed": 0, "errors": [], "ranked_by_net_per_unit": [{"index": 0, "label": "holder", "unit_cost": 7.35, "suggested_price": 15.
+OK price_check {"channel": "etsy", "current_price": 24.99, "unit_cost": 12.79, "gross": 24.99, "fees": {"transaction": 1.62, "processing": 0.75, "processing_fixed": 0.25, "lis
+OK filament_grams {"material": "pla", "density_g_cm3": 1.24, "basis": "60.0 m of 1.75 mm filament", "volume_cm3": 144.32, "grams": 178.95, "material_cost": 3.58, "filament_per_kg
+OK machine_rate {"machine_per_hour": 0.19, "machine_per_hour_excluding_power": 0.17, "breakdown_per_hour": {"depreciation": 0.12, "maintenance": 0.05, "power": 0.02}, "assumpti
+OK check_listing_health {"id": "L1", "score": 79, "grade": "B", "confidence_pct": 86, "confidence_note": "Share of core public fields supplied; a high score on low confidence means 'no
+OK check_shop_health {"count": 1, "ok_count": 1, "error_count": 0, "avg_score": 79.0, "grade_counts": {"B": 1}, "category_avg_earned": {"media": 25.0, "offer_clarity": 22.0, "descri
+OK check_shop_csv {"count": 1, "ok_count": 1, "error_count": 0, "avg_score": 50.0, "grade_counts": {"D": 1}, "category_avg_earned": {"media": 13.0, "offer_clarity": 11.0, "descri
+OK parse_listing_url {"listing_id": "1234567890", "slug": "wall-funnel-holder", "canonical_url": "https://www.etsy.com/listing/1234567890", "fetched": false, "note": "ID extracted f
+OK audit_store_page {"version": "0.1.0", "url": "https://example-store.com/products/holder", "is_product_page": true, "overall_score": 19, "grade": "F", "category_scores": {"seo": 
+OK audit_store_batch {"version": "0.1.0", "pages_audited": 1, "error_count": 0, "errors": [], "average_score": 32, "worst_pages": [{"url": "https://example-store.com/", "overall_sco
+OK validate_llms_txt {"present": true, "valid_shape": false, "issues": ["most links have no ': note' explaining what the page answers"], "site_name": "Store", "sections": ["Products
+OK generate_llms_txt {"llms_txt_draft": "# Example Store\n\n> Garage organizers\n\n## Pages\n- [Holder](https://example-store.com/holder)\n", "link_count": 1, "todo": ["review every
+OK generate_product_schema {"product_jsonld_draft": {"@context": "https://schema.org", "@type": "Product", "name": "Wall Funnel Holder", "offers": {"@type": "Offer", "price": 48.99, "pric
+SMOKE PASS: 35 tools listed, 35 real calls, all isError=false

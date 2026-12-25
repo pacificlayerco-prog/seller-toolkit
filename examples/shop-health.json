@@ -1,0 +1,80 @@
+{
+ "args": {
+  "as_of": "2026-12-25",
+  "listings": [
+   {
+    "accepts_returns": true,
+    "attributes": [
+     "black",
+     "wall mount"
+    ],
+    "category": "Garage Storage",
+    "currency": "USD",
+    "description": "Wall-mounted holder for three funnels, 9 x 4 x 3 inches, made of PLA in your choice of color. Package includes the holder and mounting screws; funnels are not included. Ships in 3-5 business days with tracking, and returns are accepted within 30 days.",
+    "faq_count": 4,
+    "free_shipping": true,
+    "id": "healthy-funnel-holder",
+    "is_digital": false,
+    "materials": [
+     "PLA"
+    ],
+    "photo_count": 12,
+    "photos_with_alt_text": 12,
+    "price": 48.99,
+    "processing_max_days": 5,
+    "processing_min_days": 3,
+    "quantity": 25,
+    "return_window_days": 30,
+    "shipping_cost": 0,
+    "ships_to_countries": 4,
+    "shop_rating": 5.0,
+    "shop_review_count": 37,
+    "smallest_photo_px": 2400,
+    "state": "active",
+    "tags": [
+     "funnel holder",
+     "garage organizer",
+     "oil change tool",
+     "wall mount holder",
+     "shop organizer",
+     "mechanic gift",
+     "garage storage",
+     "tool holder wall",
+     "funnel storage",
+     "workshop organizer",
+     "oil funnel rack",
+     "dad garage gift",
+     "3d printed holder"
+    ],
+    "title": "Wall Funnel Holder for Garage Oil Changes, 3 Funnels",
+    "variation_count": 8,
+    "video_count": 1
+   },
+   {
+    "accepts_returns": false,
+    "attributes": [],
+    "description": "Nice holder.",
+    "faq_count": 0,
+    "free_shipping": false,
+    "id": "sick-listing",
+    "is_digital": false,
+    "personalization_offered": false,
+    "photo_count": 2,
+    "price": 24.99,
+    "processing_max_days": 14,
+    "processing_min_days": 7,
+    "quantity": 1,
+    "sale_price": 24.99,
+    "shipping_cost": 5.99,
+    "ships_to_countries": 1,
+    "state": "active",
+    "tags": [
+     "holder"
+    ],
+    "title": "PERFECT AMAZING BEST GIFT FREE SHIPPING PERSONALIZED DIGITAL DOWNLOAD WALL HOLDER THING FOR EVERYONE YOU KNOW AND LOVE BUY NOW",
+    "video_count": 0
+   }
+  ]
+ },
+ "tool": "check_shop_health"
+}

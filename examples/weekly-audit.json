@@ -1,0 +1,1 @@
+{"tool":"batch_audit","args":{"profile":{"label":"monday-etsy","channel":"etsy","rate_per_lb":1.5,"margin_floor_pct":25,"alert_recoverable_min":1.0},"csv_text":"order_id,price,shipping_charged,item_cost,shipping_cost,length,width,height,actual_lb,billed_lb,label_id\nA,20,0,5,4,6,4,2,2,5,L1\nB,48.99,5.99,14.2,6.4,12,12,12,3,,L1"}}
